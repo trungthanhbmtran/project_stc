@@ -1,0 +1,66 @@
+syntax = "proto3";
+
+package search;
+
+service SearchService {
+  rpc IndexDocument (IndexDocumentRequest) returns (IndexDocumentResponse);
+  rpc SearchDocuments (SearchDocumentsRequest) returns (SearchDocumentsResponse);
+  rpc GetAllDocuments (SearchRequest) returns (SearchResponse);
+}
+
+
+message IndexDocumentRequest {
+  repeated Document documents = 1;
+}
+
+message SortField {
+  string field = 1;
+  string order = 2; // asc or desc
+}
+
+message IndexDocumentResponse {
+  string status = 1;
+}
+
+message SearchDocumentsRequest {
+  string query = 1;
+  int32 page = 2;
+  int32 size = 3;
+  string index = 4;
+  repeated SortField sortFields = 5;
+  map<string, string> filters = 6;
+}
+
+message SearchDocumentsResponse {
+  int32 total = 1;
+  repeated Document documents = 1;
+}
+
+message SearchRequest {
+  string index = 1;
+  int32 page = 2;
+  int32 pageSize = 3;
+  map<string, string> filters = 4; // Thêm bộ lọc dưới dạng map
+}
+
+message Source {
+    int32 id = 1;
+    string user = 2;
+    int32 totalPrice = 3;
+    string firstName = 4;
+    string lastName = 5;
+  }
+
+message Document {
+   map<string, string> fields = 1;
+}
+
+message SearchResponse {
+  int32 currentPage = 1;
+  int32 totalPages = 2;
+  int32 totalItems = 3;
+  int32 itemsFrom = 4;
+  int32 itemsTo = 5;
+  int32 pageSize = 6;
+  repeated Document data = 7;
+}

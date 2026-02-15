@@ -1,0 +1,53 @@
+syntax = "proto3";
+
+package order;
+
+// The order service definition.
+service OrderService {
+  // Sends an order
+  rpc CreateOrder (OrderRequest) returns (OrderResponse) {}
+
+  // Retrieves an order by ID
+  rpc GetOrder (GetOrderRequest) returns (OrderResponse) {}
+
+  // Updates an existing order
+  rpc UpdateOrder (UpdateOrderRequest) returns (OrderResponse) {}
+
+  // Deletes an order by ID
+  rpc DeleteOrder (DeleteOrderRequest) returns (DeleteOrderResponse) {}
+}
+
+// The request message containing the order's details for adding or updating an order.
+message OrderRequest {
+  string id = 1;
+  string product = 2;
+  int32 quantity = 3;
+}
+
+// The request message containing the order's ID.
+message GetOrderRequest {
+  string id = 1;
+}
+
+// The request message containing the updated order's details.
+message UpdateOrderRequest {
+  string id = 1;
+  string product = 2;
+  int32 quantity = 3;
+}
+
+// The request message containing the order's ID to delete.
+message DeleteOrderRequest {
+  string id = 1;
+}
+
+// The response message containing the order's confirmation.
+message OrderResponse {
+  string id = 1;
+  string status = 2;
+}
+
+// The response message for delete operation.
+message DeleteOrderResponse {
+  string status = 1;
+}

@@ -1,0 +1,91 @@
+syntax = "proto3";
+import "google/protobuf/empty.proto";
+
+package auth;
+
+// Employee message definition
+
+message Employee {
+  string id_population = 1;
+  string phoneNumber = 2;
+  uint32  code_employee = 3; // Corrected typo in field name
+  string address = 4;
+  string email = 5;
+}
+
+message GetEmployeeByIdRequest {
+  int32 employeeId = 1;
+}
+
+message UpdateEmployeeRequest {
+  int32 employeeId = 1;
+  Employee updatedEmployee = 2;
+}
+
+message DeleteEmployeeRequest {
+  int32 employeeId = 1;
+}
+
+message LoginRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message LogoutRequest {
+  string refreshToken = 1; // Assuming JWT or similar token
+}
+
+message LoginResponse {
+  string accessToken = 1; // JWT or similar access token
+  string refreshToken = 2; // JWT or similar access token
+  // Additional fields as needed
+}
+
+message RefreshTokenRequest {
+  string refreshToken = 1;
+}
+
+message RefreshTokenResponse {
+  string refreshToken = 1; // New token
+}
+
+
+service UserService {
+  rpc createUser(LoginResponse) returns (LoginResponse);
+  rpc getUser(GetEmployeeByIdRequest) returns (LoginResponse);
+  rpc updateUser(UpdateEmployeeRequest) returns (LoginResponse);
+  rpc deleteUser(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+service RoleService {
+  rpc createRole(LoginResponse) returns (LoginResponse);
+  rpc getRole(GetEmployeeByIdRequest) returns (LoginResponse);
+  rpc updateRole(UpdateEmployeeRequest) returns (LoginResponse);
+  rpc deleteRole(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+
+service PermissionService {
+  rpc createPermission(LoginResponse) returns (LoginResponse);
+  rpc getPermission(GetEmployeeByIdRequest) returns (LoginResponse);
+  rpc updatePermission(UpdateEmployeeRequest) returns (LoginResponse);
+  rpc deletePermission(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+
+service ResourceService {
+  rpc createResource(LoginResponse) returns (LoginResponse);
+  rpc getResource(GetEmployeeByIdRequest) returns (LoginResponse);
+  rpc updateResource(UpdateEmployeeRequest) returns (LoginResponse);
+  rpc deleteResource(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+
+service AuthencationService {
+  rpc Login(LoginRequest) returns (LoginResponse);
+  rpc Logout(LogoutRequest) returns (google.protobuf.Empty);
+  rpc Register(LoginRequest) returns (google.protobuf.Empty);
+  rpc RefreshToken(RefreshTokenRequest) returns (RefreshTokenResponse);
+}
+
+

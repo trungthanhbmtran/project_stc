@@ -1,0 +1,1811 @@
+info: Dec-13-2023 21:16:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:30 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/hrm/missionsdepartments/[object%20Object] HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:33 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:37 +0000] "GET /v1/hrm/missionsdepartments/[object%20Object] HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:16:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:37 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:38 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:38 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:16:38 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:38 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:16:38 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:38 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:38 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:38 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:16:38 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:38 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:16:38 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:38 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:38 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:38 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:16:45 	::ffff:113.189.48.106 - - [13/Dec/2023:14:16:45 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:12 +0000] "GET /v1/user/grouproles HTTP/1.1" 200 408 "-" "undici"
+
+info: Dec-13-2023 21:17:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:12 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:12 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:12 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:14 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:14 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:17:14 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:14 +0000] "GET /v1/user/grouproles HTTP/1.1" 200 408 "-" "undici"
+
+info: Dec-13-2023 21:17:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:17 +0000] "GET /v1/user/roles/1 HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:17:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:17 +0000] "GET /v1/user/grouproles HTTP/1.1" 200 408 "-" "undici"
+
+info: Dec-13-2023 21:17:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:17 +0000] "GET /v1/user/roles/2 HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:17:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:17 +0000] "GET /v1/user/grouproles HTTP/1.1" 200 408 "-" "undici"
+
+info: Dec-13-2023 21:17:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:19 +0000] "GET /v1/user/roles/0 HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:17:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:19 +0000] "GET /v1/user/grouproles HTTP/1.1" 200 408 "-" "undici"
+
+info: Dec-13-2023 21:17:22 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:22 +0000] "GET /v1/user/getlist HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:26 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:26 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:17:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:26 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:17:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:26 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:26 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:29 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:29 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:17:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:29 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:17:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:29 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:29 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:17:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:17:29 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:01 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:01 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:01 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:18:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:01 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:01 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:18:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:01 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:05 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:05 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:18:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:05 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:18:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:05 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:05 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:05 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:20 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:20 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:18:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:20 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:18:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:20 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:20 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:20 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:22 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:22 +0000] "GET /v1/user/getlist HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:18:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:32 +0000] "OPTIONS /v1/user/logout HTTP/1.1" 204 0 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 21:18:32 	401 - Unauthorized - /v1/user/logout - DELETE - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:32 +0000] "DELETE /v1/user/logout HTTP/1.1" 401 49 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 21:18:33 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:18:33 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:18:33 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:18:33 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:18:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:40 +0000] "OPTIONS /v1/user/logout HTTP/1.1" 204 0 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 21:18:40 	401 - Unauthorized - /v1/user/logout - DELETE - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:40 +0000] "DELETE /v1/user/logout HTTP/1.1" 401 49 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 21:18:40 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:18:40 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:18:40 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:18:40 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:18:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:18:41 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:41 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:41 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:41 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:41 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:41 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:41 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:41 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:41 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:41 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:41 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:41 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:41 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:41 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:18:41 	::ffff:113.189.48.106 - - [13/Dec/2023:14:18:41 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/population/profile HTTP/1.1" 200 376 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/population/profile HTTP/1.1" 200 376 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:26:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:54 +0000] "GET /v1/population/persons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:26:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:54 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:26:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:54 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:26:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:54 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:26:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:54 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:26:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:54 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:26:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:54 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:26:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:26:54 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/population/persons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:08 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:28 +0000] "GET /v1/population/persons?pageSize=2 HTTP/1.1" 200 822 "-" "undici"
+
+info: Dec-13-2023 21:27:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:28 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:28 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:28 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:28 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:29 +0000] "GET /v1/population/persons?pageSize=2&page=2 HTTP/1.1" 200 811 "-" "undici"
+
+info: Dec-13-2023 21:27:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:29 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:29 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:29 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:29 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/population/persons?pageSize=2&page=3 HTTP/1.1" 200 815 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/population/persons?pageSize=2&page=4 HTTP/1.1" 200 820 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/population/persons?pageSize=2&page=5 HTTP/1.1" 200 824 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:30 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/population/persons?pageSize=2&page=6 HTTP/1.1" 200 839 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/population/persons?pageSize=2&page=7 HTTP/1.1" 200 852 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/population/persons?pageSize=2&page=8 HTTP/1.1" 200 834 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:31 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:32 +0000] "GET /v1/population/persons?pageSize=2&page=9 HTTP/1.1" 200 467 "-" "undici"
+
+info: Dec-13-2023 21:27:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:32 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:32 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:32 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:32 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:35 +0000] "GET /v1/population/persons?pageSize=2&page=8&region=1 HTTP/1.1" 200 834 "-" "undici"
+
+info: Dec-13-2023 21:27:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:35 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:35 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:35 +0000] "GET /v1/location/districts/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:35 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:35 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:36 +0000] "GET /v1/population/persons?pageSize=2&page=8&region=1&provincecode=06 HTTP/1.1" 200 834 "-" "undici"
+
+info: Dec-13-2023 21:27:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:36 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:36 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:36 +0000] "GET /v1/location/districts/06 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:36 +0000] "GET /v1/location/wards/undefined HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:36 +0000] "GET /v1/population/persons?pageSize=2&page=8&region=1&provincecode=06&districtcode=062 HTTP/1.1" 200 834 "-" "undici"
+
+info: Dec-13-2023 21:27:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:36 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:36 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:37 +0000] "GET /v1/location/districts/06 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:37 +0000] "GET /v1/location/wards/062 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:37 +0000] "GET /v1/population/persons?pageSize=2&page=8&region=1&provincecode=06&districtcode=062&wardcode=01942 HTTP/1.1" 200 834 "-" "undici"
+
+info: Dec-13-2023 21:27:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:37 +0000] "GET /v1/location/country HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:37 +0000] "GET /v1/location/provinces/1 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:37 +0000] "GET /v1/location/districts/06 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:37 +0000] "GET /v1/location/wards/062 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:43 +0000] "GET /v1/hrm/missionsdepartments/[object%20Object] HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:27:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:43 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:43 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:43 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:27:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:27:43 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:28:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:49 +0000] "GET /v1/hrm/missionsdepartments/[object%20Object] HTTP/1.1" 200 15 "-" "undici"
+
+info: Dec-13-2023 21:28:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:49 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:28:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:49 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:28:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:49 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:28:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:49 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:28:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:49 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:28:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:49 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:28:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:49 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:28:50 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:50 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:28:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:51 +0000] "GET /v1/user/getlist/13 HTTP/1.1" 200 2 "-" "undici"
+
+info: Dec-13-2023 21:28:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:51 +0000] "GET /v1/fashion/nestedcategories?id=13 HTTP/1.1" 200 126 "-" "undici"
+
+info: Dec-13-2023 21:28:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:51 +0000] "GET /v1/hrm/missionsdepartments/13 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:28:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:28:51 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:32 +0000] "GET /v1/user/getlist HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:32 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:32 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:43:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:32 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:43:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:32 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:43:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:32 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:32 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:43:32 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:32 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:36 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:39 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:39 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:43:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:39 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:43:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:39 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:39 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:43:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:43:39 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:30 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:37 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:37 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:46 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:49 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:49 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:56 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:56 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:44:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:44:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:46:48 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:46:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:46:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:46:48 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:46:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:46:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:46:48 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:46:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:46:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:46:48 	401 - jwt malformed - /v1/user/getinfouser - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:46:48 	::ffff:113.189.48.106 - - [13/Dec/2023:14:46:48 +0000] "GET /v1/user/getinfouser HTTP/1.1" 401 50 "-" "undici"
+
+info: Dec-13-2023 21:48:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:48:27 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:48:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:48:27 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:48:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:48:27 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:48:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:48:27 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:48:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:48:27 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:48:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:48:27 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:51 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:51 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:51 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:51 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:51 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:51 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:49:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:51 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:49:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:49:51 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:12 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:12 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:26 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:50:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:50:27 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:17 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:17 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:24 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:24 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:24 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:24 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:24 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:24 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:25 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:51:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:25 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:25 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:51:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:25 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:25 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:25 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:25 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:26 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:26 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:27 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:27 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:30 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:30 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:31 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/hrm/missionsdepartments/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/roles/undefined HTTP/1.1" 200 292 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getlist/21 HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/hrm/positiondepartments HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/fashion/nestedcategories?id=21 HTTP/1.1" 200 160 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/population/listpersons HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:39 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:39 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:57 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:57 +0000] "GET /v1/fashion/categories HTTP/1.1" 200 551 "-" "undici"
+
+info: Dec-13-2023 21:51:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:51:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:51:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:52:09 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:09 +0000] "GET /v1/fashion/categories HTTP/1.1" 200 551 "-" "undici"
+
+info: Dec-13-2023 21:52:09 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:09 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:52:09 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:09 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:52:09 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:09 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:52:09 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:09 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:52:54 	500 - Unknown column 'nested_categories.params' in 'where clause' - /v1/fashion/categories?params - GET - ::ffff:113.189.48.106
+
+info: Dec-13-2023 21:52:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:54 +0000] "GET /v1/fashion/categories?params HTTP/1.1" 500 96 "-" "undici"
+
+info: Dec-13-2023 21:52:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:54 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:52:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:54 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:52:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:54 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:52:54 	::ffff:113.189.48.106 - - [13/Dec/2023:14:52:54 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:04 +0000] "GET /v1/fashion/categories HTTP/1.1" 200 551 "-" "undici"
+
+info: Dec-13-2023 21:53:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:08 +0000] "GET /v1/fashion/categories?name=%22 HTTP/1.1" 200 4 "-" "undici"
+
+info: Dec-13-2023 21:53:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:08 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:08 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:08 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:08 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:08 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:15 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:15 +0000] "GET /v1/fashion/categories?name= HTTP/1.1" 200 4 "-" "undici"
+
+info: Dec-13-2023 21:53:15 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:15 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:15 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:15 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:15 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:15 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:15 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:15 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:18 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:18 +0000] "GET /v1/fashion/categories?name=%22Menu%22 HTTP/1.1" 200 4 "-" "undici"
+
+info: Dec-13-2023 21:53:18 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:18 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:18 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:18 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:18 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:18 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:18 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:18 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:19 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 21:53:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:19 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:20 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:24 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:24 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 21:53:24 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:24 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:24 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:24 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:24 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:24 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:24 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:24 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:34 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:34 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 21:53:34 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:34 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:34 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:34 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:34 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:34 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:34 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:34 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:40 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 21:53:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:40 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:40 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:43 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 21:53:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:43 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:43 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:43 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:43 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:43 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:46 +0000] "GET /v1/fashion/categories?name=undefined HTTP/1.1" 200 4 "-" "undici"
+
+info: Dec-13-2023 21:53:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:46 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:46 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:46 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:46 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:46 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:52 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:52 +0000] "GET /v1/fashion/categories?name=undefined HTTP/1.1" 200 4 "-" "undici"
+
+info: Dec-13-2023 21:53:52 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:52 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:52 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:52 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:52 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:52 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:52 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:52 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:58 +0000] "GET /v1/fashion/categories?name=%C4%90%C6%A1n%20v%E1%BB%8B HTTP/1.1" 200 176 "-" "undici"
+
+info: Dec-13-2023 21:53:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:53:58 	::ffff:113.189.48.106 - - [13/Dec/2023:14:53:58 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:01 +0000] "GET /v1/fashion/categories?name=%C4%90%C6%A1n HTTP/1.1" 200 4 "-" "undici"
+
+info: Dec-13-2023 21:54:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:01 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:01 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:01 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:01 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:01 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:02 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:02 +0000] "GET /v1/fashion/categories?name=%C4%90%C6%A1nV%E1%BB%8B HTTP/1.1" 200 4 "-" "undici"
+
+info: Dec-13-2023 21:54:02 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:02 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:02 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:02 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:02 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:02 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:02 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:02 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:16 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:16 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 21:54:16 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:16 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:16 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:16 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:16 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:16 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:16 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:16 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:21 +0000] "GET /v1/fashion/categories?name=%C4%90%C6%A1n%20v%E1%BB%8B HTTP/1.1" 200 176 "-" "undici"
+
+info: Dec-13-2023 21:54:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:21 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:28 +0000] "GET /v1/fashion/categories?name=%C4%90%C6%A1n%20v%E1%BB%8B HTTP/1.1" 200 176 "-" "undici"
+
+info: Dec-13-2023 21:54:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:28 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:36 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 21:54:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:54:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:54:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:55:13 	::ffff:127.0.0.1 - - [13/Dec/2023:14:55:13 +0000] "GET /v1/fashion/categories HTTP/1.1" 200 551 "-" "vscode-restclient"
+
+info: Dec-13-2023 21:55:23 	::ffff:127.0.0.1 - - [13/Dec/2023:14:55:23 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "vscode-restclient"
+
+info: Dec-13-2023 21:55:35 	::ffff:127.0.0.1 - - [13/Dec/2023:14:55:35 +0000] "GET /v1/fashion/categories?name=%C4%90%C6%A1n%20v%E1%BB%8B HTTP/1.1" 200 176 "-" "vscode-restclient"
+
+info: Dec-13-2023 21:56:01 	::ffff:127.0.0.1 - - [13/Dec/2023:14:56:01 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "vscode-restclient"
+
+info: Dec-13-2023 21:57:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:04 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:57:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:04 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:04 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:05 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:57:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:05 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:05 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:05 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:05 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:05 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:11 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:57:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:11 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:13 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:13 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:57:13 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:13 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:13 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:13 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:13 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:13 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:13 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:13 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:42 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:42 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:57:42 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:42 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:42 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:42 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:42 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:42 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:42 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:42 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:47 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:47 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:57:47 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:47 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:47 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:47 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:47 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:47 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:47 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:47 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:50 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:50 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:57:50 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:50 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:50 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:50 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:50 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:50 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:57:50 	::ffff:113.189.48.106 - - [13/Dec/2023:14:57:50 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:29 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:29 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:33 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:59:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:33 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:36 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:59:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:36 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:36 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:51 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:59:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:51 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:51 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:51 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:51 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:51 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:59 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:59 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 21:59:59 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:59 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:59 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:59 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:59 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:59 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 21:59:59 	::ffff:113.189.48.106 - - [13/Dec/2023:14:59:59 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:05 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:05 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:00:05 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:05 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:05 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:05 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:05 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:05 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:05 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:05 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:10 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:00:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:12 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:12 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:00:12 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:12 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:12 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:12 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:12 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:12 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:12 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:12 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:22 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:00:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:22 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:22 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:22 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:22 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:28 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:28 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:00:28 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:28 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:28 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:28 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:28 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:31 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:31 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:00:31 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:31 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:31 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:31 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:31 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:33 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:33 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:00:33 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:33 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:33 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:00:33 	::ffff:113.189.48.106 - - [13/Dec/2023:15:00:33 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:08:23 	::ffff:113.189.48.106 - - [13/Dec/2023:15:08:23 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:08:23 	::ffff:113.189.48.106 - - [13/Dec/2023:15:08:23 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:08:23 	::ffff:113.189.48.106 - - [13/Dec/2023:15:08:23 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:08:23 	::ffff:113.189.48.106 - - [13/Dec/2023:15:08:23 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:08:23 	::ffff:113.189.48.106 - - [13/Dec/2023:15:08:23 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:43 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:43 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:29:43 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:43 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:43 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:43 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:43 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:43 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:43 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:43 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:47 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:47 +0000] "GET /v1/fashion/categories?name=V%C4%83n%20ph%C3%B2ng%20%C4%90%C4%83ng%20k%C3%BD%20%C4%91%E1%BA%A5t%20%C4%91ai HTTP/1.1" 200 757 "-" "undici"
+
+info: Dec-13-2023 22:29:47 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:47 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:47 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:47 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:47 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:47 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:47 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:47 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:52 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:52 +0000] "GET /v1/fashion/categories?name=Meu HTTP/1.1" 200 4 "-" "undici"
+
+info: Dec-13-2023 22:29:52 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:52 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:52 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:52 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:52 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:52 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:52 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:52 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:54 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:54 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 22:29:54 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:54 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:54 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:54 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:54 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:54 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:54 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:54 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:55 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:55 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 22:29:55 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:55 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:55 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:55 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:55 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:55 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:29:55 	::ffff:113.189.48.106 - - [13/Dec/2023:15:29:55 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:01 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:01 +0000] "GET /v1/fashion/categories?name=Menu HTTP/1.1" 200 429 "-" "undici"
+
+info: Dec-13-2023 22:30:01 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:01 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:01 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:01 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:01 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:01 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:01 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:01 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:35 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:35 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:30:35 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:35 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:35 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:35 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:35 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:59 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:59 +0000] "OPTIONS /v1/fashion/nestedcategories HTTP/1.1" 204 0 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:30:59 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:59 +0000] "DELETE /v1/fashion/nestedcategories HTTP/1.1" 200 8 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:30:59 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:59 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:30:59 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:59 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:59 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:59 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:59 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:59 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:30:59 	::ffff:113.189.48.106 - - [13/Dec/2023:15:30:59 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:32:44 	::ffff:113.189.48.106 - - [13/Dec/2023:15:32:44 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:32:44 	::ffff:113.189.48.106 - - [13/Dec/2023:15:32:44 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:32:44 	::ffff:113.189.48.106 - - [13/Dec/2023:15:32:44 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:32:44 	::ffff:113.189.48.106 - - [13/Dec/2023:15:32:44 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:32:44 	::ffff:113.189.48.106 - - [13/Dec/2023:15:32:44 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:06 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:06 +0000] "OPTIONS /v1/fashion/nestedcategories HTTP/1.1" 204 0 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:08 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:08 +0000] "PUT /v1/fashion/nestedcategories HTTP/1.1" 200 143 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:09 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:09 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:09 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:09 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:09 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:09 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:09 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:09 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:09 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:09 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "PUT /v1/fashion/nestedcategories HTTP/1.1" 200 143 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "PUT /v1/fashion/nestedcategories HTTP/1.1" 200 143 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:10 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:10 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:11 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:11 +0000] "PUT /v1/fashion/nestedcategories HTTP/1.1" 200 143 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:11 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:11 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:11 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:11 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:11 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:11 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:11 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:16 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:16 +0000] "OPTIONS /v1/fashion/nestedcategories HTTP/1.1" 204 0 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:18 	500 - Cannot destructure property 'lft' of '(intermediate value)' as it is null. - /v1/fashion/nestedcategories - DELETE - ::ffff:113.189.48.106
+
+info: Dec-13-2023 22:33:18 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:18 +0000] "DELETE /v1/fashion/nestedcategories HTTP/1.1" 500 111 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:18 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:18 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:18 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:18 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:18 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:18 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:18 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:18 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:18 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:18 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:19 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:19 +0000] "DELETE /v1/fashion/nestedcategories HTTP/1.1" 200 8 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:19 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:19 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:19 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:19 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:19 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:19 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:19 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "DELETE /v1/fashion/nestedcategories HTTP/1.1" 200 8 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:20 	500 - Cannot destructure property 'lft' of '(intermediate value)' as it is null. - /v1/fashion/nestedcategories - DELETE - ::ffff:113.189.48.106
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "DELETE /v1/fashion/nestedcategories HTTP/1.1" 500 111 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:20 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:20 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "DELETE /v1/fashion/nestedcategories HTTP/1.1" 200 8 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "DELETE /v1/fashion/nestedcategories HTTP/1.1" 200 8 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:21 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:21 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:22 +0000] "OPTIONS /v1/fashion/nestedcategories HTTP/1.1" 204 0 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:22 +0000] "DELETE /v1/fashion/nestedcategories HTTP/1.1" 200 8 "http://localhost:3000/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+info: Dec-13-2023 22:33:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:22 +0000] "GET /v1/fashion/nestedcategories HTTP/1.1" 200 - "-" "undici"
+
+info: Dec-13-2023 22:33:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:22 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:22 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:22 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+info: Dec-13-2023 22:33:22 	::ffff:113.189.48.106 - - [13/Dec/2023:15:33:22 +0000] "GET /v1/user/getinfouser HTTP/1.1" 200 61 "-" "undici"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

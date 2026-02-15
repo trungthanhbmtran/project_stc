@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package fileupload;
+
+service FileUploadService {
+    rpc UploadFile(stream FileRequest) returns (UploadStatus);
+}
+
+message FileRequest {
+    string filename = 1;
+    bytes data = 2;
+}
+
+message UploadStatus {
+    bool success = 1;
+    string message = 2;
+}

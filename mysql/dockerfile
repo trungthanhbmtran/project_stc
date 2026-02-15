@@ -1,0 +1,15 @@
+FROM mysql:latest
+
+LABEL maintainer="Thanhkute"
+
+ENV MYSQL_ROOT_PASSWORD=mypassword
+# ENV MYSQL_USER=mysqluser
+# ENV MYSQL_PASSWORD=mysqlpw
+
+# COPY vpdkdd_backup.sql /docker-entrypoint-initdb.d/vpdkdd_backup.sql
+# COPY population.sql /docker-entrypoint-initdb.d/population.sql
+# COPY vietnamese.sql /docker-entrypoint-initdb.d/vietnamese.sql
+# COPY admin_departments.sql /docker-entrypoint-initdb.d/admin_departments.sql
+# COPY admin_systems.sql /docker-entrypoint-initdb.d/admin_systems.sql
+
+EXPOSE 3306

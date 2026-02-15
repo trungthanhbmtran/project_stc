@@ -1,0 +1,171 @@
+version: "3.9"
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: app-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_PASSWORD}
+    ports:
+      - "${DB_PORT}:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-p${DB_PASSWORD}"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - grpc-network
+
+  redis:
+    image: redis:alpine
+    command: redis-server --appendonly yes
+    ports:
+      - "${REDIS_PORT}:6379"
+    networks:
+      - grpc-network
+
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    container_name: rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    networks:
+      - grpc-network
+
+  hrm_service:
+    build: ./hrm_service
+    environment:
+      DB_HOST: ${DB_HOST}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: admin_hrm
+      RABBITMQ_URL: ${RABBITMQ_URL}
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "50052:50052"
+    networks:
+      - grpc-network
+
+  population_service:
+    build: ./population_service
+    environment:
+      DB_HOST: ${DB_HOST}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: population_administrative_units
+      RABBITMQ_URL: ${RABBITMQ_URL}
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "50054:50054"
+    networks:
+      - grpc-network
+
+  user_service:
+    build: ./user_service
+    environment:
+      DB_HOST: ${DB_HOST}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: admin_systems
+      REDIS_HOST: ${REDIS_HOST}
+      REDIS_PORT: ${REDIS_PORT}
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    ports:
+      - "50053:50053"
+    networks:
+      - grpc-network
+
+  storage_service:
+    build: ./storage_service
+    environment:
+      NODE_ENV: production
+      PORT: 50059
+    ports:
+      - "50059:50059"
+    networks:
+      - grpc-network
+
+  posts_service:
+    build: ./posts_service
+    environment:
+      DB_HOST: ${DB_HOST}
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: admin_posts
+      RABBITMQ_URL: ${RABBITMQ_URL}
+      REDIS_URL: redis://${REDIS_HOST}:${REDIS_PORT}
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "50060:50060"
+    networks:
+      - grpc-network
+
+  gateway_service:
+    build: ./gateway_service
+    environment:
+      EMPLOYEE_SERVICE_URL: ${EMPLOYEE_SERVICE_URL}
+      DEPARTMENT_SERVICE_URL: ${DEPARTMENT_SERVICE_URL}
+      JOBTITLE_SERVICE_URL: ${JOBTITLE_SERVICE_URL}
+      AUTH_SERVICE_URL: ${AUTH_SERVICE_URL}
+      POPULATION_SERVICE_URL: ${POPULATION_SERVICE_URL}
+      POST_SERVICE_URL: ${POST_SERVICE_URL}
+      FILE_SERVICE_URL: ${FILE_SERVICE_URL}
+
+      REDIS_HOST: ${REDIS_HOST}
+      REDIS_PORT: ${REDIS_PORT}
+
+      ACCESS_TOKEN_SECRET: ${ACCESS_TOKEN_SECRET}
+      PORT: ${GATEWAY_PORT}
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "${GATEWAY_PORT}:${GATEWAY_PORT}"
+    volumes:
+      - ./protos:/app/protos
+    networks:
+      - grpc-network
+
+  admin_app:
+    build: ./admin_app
+    environment:
+      NEXT_PUBLIC_API_URL: "http://gateway_service:${GATEWAY_PORT}/api"
+    ports:
+      - "3000:3000"
+    depends_on:
+      gateway_service:
+        condition: service_started
+    networks:
+      - grpc-network
+
+  portal:
+    build: ./portal
+    environment:
+      NEXT_PUBLIC_API_URL: "http://gateway_service:${GATEWAY_PORT}/api"
+    ports:
+      - "80:80"
+    depends_on:
+      gateway_service:
+        condition: service_started
+    networks:
+      - grpc-network
+
+networks:
+  grpc-network:
+    driver: bridge
+
+volumes:
+  mysql_data:

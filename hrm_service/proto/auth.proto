@@ -1,0 +1,342 @@
+syntax = "proto3";
+
+package auth;
+
+message Employee {
+  string id = 1;
+  string firstname = 2;
+  string lastname = 3;
+  string email = 4;
+  int32 identitycard = 5;
+  string birthdate = 6;
+  int32 phone = 7;
+  string hometown = 8;
+  string address = 9;
+}
+
+message GetEmployeeByIdRequest {
+  int32 employeeId = 1;
+}
+
+message UpdateEmployeeRequest {
+  int32 employeeId = 1;
+  Employee updatedEmployee = 2;
+}
+
+message DeleteEmployeeRequest {
+  int32 employeeId = 1;
+}
+
+message LoginRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message LogoutRequest {
+  string refreshToken = 1; // Assuming JWT or similar token
+}
+
+message LoginResponse {
+  string accessToken = 1; // JWT or similar access token
+  string refreshToken = 2; // JWT or similar access token
+  repeated RoleResponse roles = 3;
+  string department = 4;
+  string jobtitle = 5;
+  string name = 6;
+  repeated TreeNode menuItems = 8;
+  // Additional fields as needed
+}
+
+
+message RegisterRespone {
+  string accessToken = 1; // JWT or similar access token
+  string refreshToken = 2; // JWT or similar access token
+  // Additional fields as needed
+}
+
+message RefreshTokenRequest {
+  string refreshToken = 1;
+}
+
+message RefreshTokenResponse {
+  string refreshToken = 1; // New token
+}
+
+message MenuRequest {
+  string title = 1;
+  string parentId = 2;
+}
+
+message TreeNode {
+  int32 id = 1;
+  string name = 2;
+  int32 lft = 3;
+  int32 rgt = 4;
+  string url = 5;
+  int32 depth = 6;
+  int32 roleId = 7;
+  string icon = 8;
+  repeated TreeNode children = 9;
+}
+
+
+message MenuResponse {
+  // Optional root nodes
+  repeated TreeNode menus = 1;
+}
+
+
+message MenuItemRequest {
+  string title = 1;
+  string parentId = 2;
+}
+
+message MenuItem {
+  int32 id = 1;
+  string name = 2;
+  int32 lft = 3;
+  int32 rgt = 4;
+  int32 depth = 5;
+  string icon = 6;
+  string url = 7;
+  int32 roleId = 8;
+  string createdAt = 9;
+  string updatedAt = 10;
+}
+
+message NestedSetNode {
+  int32 id = 1;
+  string name = 2;
+  int32 parentId = 3;
+  int32 lft = 4;
+  int32 rgt = 5;
+  string url = 6;
+  repeated NestedSetNode children = 7;
+}
+
+// Define a message for the response containing nested set data
+message NestedSetResponse {
+  repeated NestedSetNode menuItems = 1;
+}
+
+message UserRequest {
+  uint32 id = 1;
+  string username = 2;
+  string password = 3;
+  string name = 4;
+  uint32 roleId = 6;
+  Employee employee = 7;
+  int32 administrativeUnitId = 8;
+  string administrativeUnit = 9;
+}
+
+
+message UsersRequests {
+  int32 page = 1;
+  int32 pageSize = 2;
+  string search = 3;
+  string administrativeUnitId = 4;
+  string roleId = 5;
+
+}
+
+message Person {
+  string id = 1;
+  string firstname = 2;
+  string lastname = 3;
+  string email = 4;
+  int32 identitycard = 5;
+  string birthdate = 6;
+  int32 phone = 7;
+  string hometown = 8;
+  string address = 9;
+  string avatar = 10;
+}
+
+message User {
+  string username = 1;
+  string password = 2;
+  int32 employeeId = 3;
+  int32 roleId = 4;
+  string administrativeUnit = 5;
+  string Role = 6;
+  string name = 7;
+  bool isActive= 8;
+  int32 id = 9;
+  int32 administrativeUnitId = 10;
+}
+
+
+message UserResponse {
+  bool created = 1;
+  string message = 2;
+  User data = 3;
+  // string username = 1;
+  // string password = 2;
+  // int32 employeeId = 3;
+  // int32 roleId = 4;
+  // string administrativeUnit = 5;
+  // string Role = 6;
+  // string name = 7;
+  // bool isActive= 8;
+  // int32 id = 9;
+  // int32 administrativeUnitId = 10;
+}
+
+
+message UsersResponse {
+  int32 totalItems = 1;
+  int32 totalPages = 2;
+  int32 currentPage = 3;
+  int32 pageSize = 4;
+  int32 startItems = 5;
+  int32 endItems = 6;
+  repeated UserResponse data = 7;
+}
+
+
+message RoleRequest {
+  string name = 1;
+  string description = 2;
+}
+
+// The request message containing the role's ID.
+message RoleIDRequest {
+  int32 id = 1;
+}
+
+// The request message containing the role's name.
+message RoleNameRequest {
+  string name = 1;
+}
+
+// The request message containing the role's name and the permission's name.
+message RolePermissionRequest {
+  string roleName = 1;
+  string permissionName = 2;
+}
+
+message DepartmentsRepsone {
+  int32 key = 1;
+  string value = 2;
+}
+
+// The request message containing the role's name and the menu's name.
+message RoleMenuRequest {
+  string roleName = 1;
+  string menuName = 2;
+}
+
+// The response message containing the role's data.
+message RoleResponse {
+  int32 id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+// The response message containing a list of menus.
+message MenuListResponse {
+  repeated Menu menus = 1;
+
+  message Menu {
+    int32 id = 1;
+    string name = 2;
+  }
+}
+
+// The response message for the DeleteRole RPC.
+message DeleteRoleResponse {
+  bool success = 1;
+}
+
+message RolesRequests {
+  int32 page = 1;
+  int32 pageSize = 2;
+  string search = 3;
+  string administrativeUnitId = 4;
+  string roleId = 5;
+}
+
+message RolesResponse {
+  int32 totalItems = 1;
+  int32 totalPages = 2;
+  int32 currentPage = 3;
+  int32 pageSize = 4;
+  int32 startItems = 5;
+  int32 endItems = 6;
+  repeated RoleResponse data = 7;
+}
+
+message ValidateTokenRequest {
+  string token = 1;
+}
+
+message Payload {
+  int32 id = 1;
+  int32 identitycard = 2;
+  repeated RoleResponse roles = 3;
+}
+
+message ValidateTokenResponse {
+  bool is_valid = 1;
+  Payload payload = 2;
+}
+
+
+service UserService {
+  rpc getUser(UserRequest) returns (UserResponse) {}
+  // rpc GetUsers(UsersRequests) returns (UsersResponse) {}
+  rpc createUser(UserRequest) returns (UserResponse) {}
+  rpc updateUser(UserRequest) returns (UserResponse) {}
+  rpc deleteUser(UserRequest) returns (UserResponse) {}
+}
+
+service RoleService {
+  rpc CreateRole (RoleRequest) returns (RoleResponse) {}
+  rpc GetRole (RoleIDRequest) returns (RoleResponse) {}
+  rpc GetRoles (RolesRequests) returns (RolesResponse) {}
+  rpc GetMenusByRole (RoleNameRequest) returns (MenuListResponse) {}
+  rpc GetMenusByRoles (RoleNameRequest) returns (MenuListResponse) {}
+  rpc UpdateRole (RoleRequest) returns (RoleResponse) {}
+  rpc AddPermissionToRole (RolePermissionRequest) returns (RoleResponse) {}
+  rpc AddMenuToRole (RoleMenuRequest) returns (RoleResponse) {}
+  rpc DeleteRole (RoleIDRequest) returns (DeleteRoleResponse) {}
+}
+
+
+service PermissionService {
+  rpc createPermission(LoginResponse) returns (LoginResponse);
+  rpc getPermission(GetEmployeeByIdRequest) returns (LoginResponse);
+  rpc updatePermission(UpdateEmployeeRequest) returns (LoginResponse);
+  rpc deletePermission(DeleteEmployeeRequest) returns (LoginResponse);
+}
+
+
+service ResourceService {
+  rpc createResource(LoginResponse) returns (LoginResponse);
+  rpc getResource(GetEmployeeByIdRequest) returns (LoginResponse);
+  rpc updateResource(UpdateEmployeeRequest) returns (LoginResponse);
+  rpc deleteResource(DeleteEmployeeRequest) returns (LoginResponse);
+}
+
+
+service AuthencationService {
+  rpc Login(LoginRequest) returns (LoginResponse);
+  rpc ValidateToken(ValidateTokenRequest) returns (ValidateTokenResponse);
+  rpc Logout(LogoutRequest) returns (LoginResponse);
+  rpc Register(LoginRequest) returns (RegisterRespone){};
+  rpc RefreshToken(RefreshTokenRequest) returns (RefreshTokenResponse);
+}
+
+service MenuService {
+  rpc CreateMenu(MenuRequest) returns (MenuResponse);
+  rpc GetMenu(MenuRequest) returns (MenuResponse);
+  rpc UpdateMenu(MenuRequest) returns (MenuResponse);
+  rpc DeleteMenu(MenuRequest) returns (MenuResponse);
+
+  // rpc CreateMenuItem(MenuItemRequest) returns (MenuItemResponse);
+  // rpc GetMenuItem(MenuItemRequest) returns (MenuItemResponse);
+  // rpc UpdateMenuItem(MenuItemRequest) returns (MenuItemResponse);
+  // rpc DeleteMenuItem(MenuItemRequest) returns (MenuItemResponse);
+}
+

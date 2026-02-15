@@ -1,0 +1,70 @@
+// seeders/20220301120000-demo-users.js
+'use strict';
+
+module.exports = {
+  up: async (queryInterface, Sequelize) => {
+    return queryInterface.bulkInsert('RolePermissions', [
+      {
+        RoleId: 1,
+        PermissionId: 1, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+      {
+        RoleId: 1,
+        PermissionId: 2, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+      {
+        RoleId: 1,
+        PermissionId: 3, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+      {
+        RoleId: 2,
+        PermissionId: 1, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+      {
+        RoleId: 2,
+        PermissionId: 2, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+      {
+        RoleId: 2,
+        PermissionId: 1, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+      {
+        RoleId: 2,
+        PermissionId: 2, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+      {
+        RoleId: 3,
+        PermissionId: 1, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+      {
+        RoleId: 3,
+        PermissionId: 3, 
+        createdAt: new Date(),
+        updatedAt: new Date(),
+      },
+     
+      
+      // Add more roles as needed
+    ]);
+  },
+
+  down: async (queryInterface, Sequelize) => {
+    return queryInterface.bulkDelete('RolePermissions', null, {});
+  }
+};

@@ -1,0 +1,257 @@
+syntax = "proto3";
+import "google/protobuf/empty.proto";
+
+package hrm;
+
+// Defines an Employee
+message Employee {
+  int32 id = 1;
+  string idPopulation = 2;
+  string name = 3;
+  string phoneNumber = 4; // Updated field name to follow snake_case convention
+  uint32 codeEmployee = 5;
+  string address = 6;
+  string email = 7;
+  string avatar = 8;
+  Department department = 9;
+  JobTitle jobTitle = 10;
+}
+
+
+
+message PageListRequest {
+  int32 page = 1;
+  int32 pageSize = 2;
+  string search = 3;
+  string departmentId = 4;
+}
+
+
+
+message ListEmployeesResponse {
+  int32 totalItems = 1;
+  int32 totalPages = 2;
+  int32 currentPage = 3;
+  int32 pageSize = 4;
+  int32 startItems = 5;
+  int32 endItems = 6;
+  repeated Employee data = 7;
+}
+
+
+message Empty {}
+
+
+// Defines a Department
+
+message RequestDepartments {
+  int32 page = 1;
+  int32 pageSize = 2;
+}
+
+message Department {
+  uint32 id = 1;
+  string name = 2;
+  int32 lft = 3;
+  int32 rgt = 4;
+  int32 registernumber = 5;
+  string incorporationdate = 6;
+  string phone = 7;
+  string email = 8;
+  string description = 9;
+  int32 headoffice = 10;
+  string address = 11;
+  int32 VAT = 12;
+  int32 fax = 13; 
+  repeated DepartmentHistory departmentHistories = 14;
+  repeated JobTitle jobTitles = 15;
+  repeated DepartmentDocument departmentDocuments = 16;
+}
+
+
+message DepartmentHistory {
+  uint32 id = 1;
+  int32 name = 2;
+  repeated DepartmentDocument departmentdocuments = 11;
+}
+
+message DepartmentDocument {
+  string departmentId = 1;
+  string documentLink = 2;
+  string name = 3;
+}
+
+message InsertDepartmentRequest {
+  Department department = 1;
+  bytes fileContent = 2; // The uploaded file content
+}
+
+message InsertDepartmentResponse {
+  DepartmentDocument departmentDocument = 1;
+  string status = 2;
+  string message = 3;
+}
+
+message ListDepartmentsResponse {
+  int32 totalItems = 1;
+  int32 totalPages = 2;
+  int32 currentPage = 3;
+  int32 pageSize = 4;
+  repeated Department data = 5;
+}
+
+// Defines a JobTitle
+message JobTitle {
+  uint32 id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+// Defines a Salary
+message Salary {
+  uint32 id = 1;
+  uint32 employee_id = 2; // Field name updated to snake_case
+  int64 amount = 3;
+}
+
+// Defines an Attendance record
+message Attendance {
+  uint32 id = 1;
+  uint32 employee_id = 2; // Field name updated to snake_case
+  string date = 3;
+}
+
+// Defines a LeaveRequest
+message LeaveRequest {
+  uint32 id = 1;
+  uint32 employee_id = 2; // Field name updated to snake_case
+  string startdate = 3; // Field name updated to snake_case
+  string enddate = 4;   // Field name updated to snake_case
+  string type = 5;
+}
+
+// Request to get an employee by ID
+message GetEmployeeByIdRequest {
+  int32 id = 1; // Field name updated to snake_case
+}
+
+// Request to update an employee
+message UpdateEmployeeRequest {
+  int32 employeeid = 1; // Field name updated to snake_case
+  Employee updatedemployee = 2; // Field name updated to snake_case
+}
+
+// Request to delete an employee
+message DeleteEmployeeRequest {
+  int32 employeeid = 1; // Field name updated to snake_case
+}
+
+// Response containing multiple JobTitles
+message JobTitlesResponse {
+  repeated JobTitle jobTitle = 1; // Field name updated to snake_case
+}
+
+message FileRequest {
+    string filename = 1;
+    bytes content = 2;
+}
+
+message DepartmentResponse {
+  string status = 1;
+  string message = 2;
+}
+
+message TreeNodeRequest {
+  int32 id = 1;
+  string name = 2;
+}
+
+
+message TreeNode {
+  int32 id = 1;
+  string name = 2;
+  repeated TreeNode children = 3;
+}
+
+// Define a message type for the tree
+message Tree {
+  // Optional root nodes
+  repeated TreeNode departments = 1;
+}
+
+
+// message DepartmentRespone {
+//   repeated Department departments = 1; // Field name updated to snake_case
+// }
+
+
+// Service for Employee operations
+service EmployeeService {
+  rpc CreateEmployee(Employee) returns (Employee);
+  rpc GetEmployee(GetEmployeeByIdRequest) returns (Employee);
+  rpc GetEmployees(PageListRequest) returns (ListEmployeesResponse);
+  rpc UpdateEmployee(UpdateEmployeeRequest) returns (Employee);
+  rpc DeleteEmployee(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+// Service for Benefit operations
+service BenefitService {
+  rpc CreateBenefit(Employee) returns (Employee);
+  rpc GetBenefit(GetEmployeeByIdRequest) returns (Employee);
+  rpc UpdateBenefit(UpdateEmployeeRequest) returns (Employee);
+  rpc DeleteBenefit(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+// Service for Department operations
+service DepartmentService {
+  rpc CreateDepartment(Department) returns (Department);
+  rpc GetDepartment(Department) returns (Department);
+  rpc GetDepartments(PageListRequest) returns (ListDepartmentsResponse);
+  rpc GetAllDepartments(TreeNodeRequest) returns (Tree);
+  // rpc InsertDepartment(InsertDepartmentRequest) returns (InsertDepartmentResponse);
+  rpc GetJobTitlesByDepartment(Department) returns (JobTitlesResponse);
+  rpc UpdateDepartment(Department) returns (Department);
+  rpc DeleteDepartment(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+// Service for JobTitle operations
+service JobTitleService {
+  rpc CreateJobTitle(JobTitle) returns (JobTitle);
+  rpc GetJobTitle(GetEmployeeByIdRequest) returns (JobTitle);
+  rpc UpdateJobTitle(JobTitle) returns (JobTitle);
+  rpc DeleteJobTitle(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+// Service for LeaveRequest operations
+service LeaveRequestService {
+  rpc CreateLeaveRequest(LeaveRequest) returns (LeaveRequest);
+  rpc GetLeaveRequest(GetEmployeeByIdRequest) returns (LeaveRequest);
+  rpc UpdateLeaveRequest(LeaveRequest) returns (LeaveRequest);
+  rpc DeleteLeaveRequest(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+// Service for Salary operations
+service SalaryService {
+  rpc CreateSalary(Salary) returns (Salary);
+  rpc GetSalary(GetEmployeeByIdRequest) returns (Salary);
+  rpc UpdateSalary(Salary) returns (Salary);
+  rpc DeleteSalary(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+// Service for Attendance operations
+service AttendanceService {
+  rpc MarkAttendance(Attendance) returns (Attendance);
+  rpc GetAttendance(GetEmployeeByIdRequest) returns (Attendance);
+  rpc UpdateAttendance(Attendance) returns (Attendance);
+  rpc DeleteAttendance(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}
+
+// Service for EmploymentHistory operations
+// Note: The EmploymentHistoryService seems to replicate AttendanceService's RPCs. 
+// Consider reviewing for distinct functionality or consolidation.
+service EmploymentHistoryService {
+  rpc MarkAttendance(Attendance) returns (Attendance);
+  rpc GetAttendance(GetEmployeeByIdRequest) returns (Attendance);
+  rpc UpdateAttendance(Attendance) returns (Attendance);
+  rpc DeleteAttendance(DeleteEmployeeRequest) returns (google.protobuf.Empty);
+}

@@ -1,0 +1,47 @@
+{
+  "development": {
+    "username": "root",
+    "password": "mypassword",
+    "database": "vietnamese_administrative_units",
+    "host": "127.0.0.1",
+    "dialect": "mysql",
+    "pool": {
+      "max": 5,
+      "min": 0,
+      "acquire": 30000,
+      "idle": 10000
+    },
+    "timezone": "+00:00",
+    "charset": "utf8mb4"
+  },
+  "test": {
+    "username": "root",
+    "password": "mypassword",
+    "database": "vietnamese_administrative_units",
+    "host": "127.0.0.1",
+    "dialect": "mysql",
+    "pool": {
+      "max": 5,
+      "min": 0,
+      "acquire": 30000,
+      "idle": 10000
+    },
+    "timezone": "+00:00",
+    "charset": "utf8mb4"
+  },
+  "production": {
+    "username": "root",
+    "password": "mypassword",
+    "database": "vietnamese_administrative_units",
+    "host": "127.0.0.1",
+    "dialect": "mysql",
+    "pool": {
+      "max": 5,
+      "min": 0,
+      "acquire": 30000,
+      "idle": 10000
+    },
+    "timezone": "+00:00",
+    "charset": "utf8mb4"
+  }
+}

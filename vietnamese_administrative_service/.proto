@@ -1,0 +1,220 @@
+syntax = "proto3";
+import "google/protobuf/empty.proto";
+
+package administrative_units;
+
+// Define the message for a region.
+message Region {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+// Define the message for a province.
+message Province {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+// Define the message for a district.
+message District {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+// Define the message for a ward.
+message Ward {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+// Define the request and response messages for each RPC method related to Region.
+
+message CreateRegionRequest {
+  string name = 1;
+  string description = 2;
+}
+
+message CreateRegionResponse {
+  Region region = 1;
+}
+
+message GetRegionRequest {
+  string id = 1;
+}
+
+message GetRegionResponse {
+  Region region = 1;
+}
+
+message UpdateRegionRequest {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+message UpdateRegionResponse {
+  Region region = 1;
+}
+
+message DeleteRegionRequest {
+  string id = 1;
+}
+
+message DeleteRegionResponse {
+  bool success = 1;
+}
+
+// Define the request and response messages for each RPC method related to Province.
+
+message CreateProvinceRequest {
+  string name = 1;
+  string description = 2;
+}
+
+message CreateProvinceResponse {
+  Province province = 1;
+}
+
+message GetProvinceRequest {
+  string id = 1;
+}
+
+message GetProvinceResponse {
+  Province province = 1;
+}
+
+message UpdateProvinceRequest {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+message UpdateProvinceResponse {
+  Province province = 1;
+}
+
+message DeleteProvinceRequest {
+  string id = 1;
+}
+
+message DeleteProvinceResponse {
+  bool success = 1;
+}
+
+// Define the request and response messages for each RPC method related to District.
+
+message CreateDistrictRequest {
+  string name = 1;
+  string description = 2;
+}
+
+message CreateDistrictResponse {
+  District district = 1;
+}
+
+message GetDistrictRequest {
+  string id = 1;
+}
+
+message GetDistrictResponse {
+  District district = 1;
+}
+
+message UpdateDistrictRequest {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+message UpdateDistrictResponse {
+  District district = 1;
+}
+
+message DeleteDistrictRequest {
+  string id = 1;
+}
+
+message DeleteDistrictResponse {
+  bool success = 1;
+}
+
+// Define the request and response messages for each RPC method related to Ward.
+
+message CreateWardRequest {
+  string name = 1;
+  string description = 2;
+}
+
+message CreateWardResponse {
+  Ward ward = 1;
+}
+
+message GetWardRequest {
+  string id = 1;
+}
+
+message GetWardResponse {
+  Ward ward = 1;
+}
+
+message UpdateWardRequest {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+message UpdateWardResponse {
+  Ward ward = 1;
+}
+
+message DeleteWardRequest {
+  string id = 1;
+}
+
+message DeleteWardResponse {
+  bool success = 1;
+}
+
+// Define the service with RPC methods.
+service RegionService {
+  rpc createRegion (CreateRegionRequest) returns (CreateRegionResponse);
+  rpc getRegion (GetRegionRequest) returns (GetRegionResponse);
+  rpc updateRegion (UpdateRegionRequest) returns (UpdateRegionResponse);
+  rpc deleteRegion (DeleteRegionRequest) returns (DeleteRegionResponse);
+}
+
+service ProvinceService {
+  rpc createProvice (CreateProvinceRequest) returns (CreateProvinceResponse);
+  rpc getProvice (GetProvinceRequest) returns (GetProvinceResponse);
+  rpc updateProvice (UpdateProvinceRequest) returns (UpdateProvinceResponse);
+  rpc deleteProvice (DeleteProvinceRequest) returns (DeleteProvinceResponse);
+}
+
+service DistrictService {
+  rpc createDisctrict (CreateDistrictRequest) returns (CreateDistrictResponse);
+  rpc getDistrict (GetDistrictRequest) returns (GetDistrictResponse);
+  rpc updateDistrict (UpdateDistrictRequest) returns (UpdateDistrictResponse);
+  rpc deleteDistrict (DeleteDistrictRequest) returns (DeleteDistrictResponse);
+}
+
+service WardService {
+  rpc createWard (CreateWardRequest) returns (CreateWardResponse);
+  rpc getWard (GetWardRequest) returns (GetWardResponse);
+  rpc updateWard (UpdateWardRequest) returns (UpdateWardResponse);
+  rpc deleteWard (DeleteWardRequest) returns (DeleteWardResponse);
+}
+
+service UnitService {
+  rpc createUnit (CreateWardRequest) returns (CreateWardResponse);
+  rpc getUnit (GetWardRequest) returns (GetWardResponse);
+  rpc updateUnit (UpdateWardRequest) returns (UpdateWardResponse);
+  rpc deleteUnit (DeleteWardRequest) returns (DeleteWardResponse);
+}
+
+
+
+

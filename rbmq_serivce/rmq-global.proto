@@ -1,0 +1,92 @@
+syntax = "proto3";
+
+package rmqglobal;
+
+service RMQGlobalService {
+  rpc Connect (ConnectRequest) returns (ConnectResponse) {}
+  rpc CreateChannel (CreateChannelRequest) returns (CreateChannelResponse) {}
+  rpc CreateExchange (CreateExchangeRequest) returns (CreateExchangeResponse) {}
+  rpc BindQueue (BindQueueRequest) returns (BindQueueResponse) {}
+  rpc Publish (PublishRequest) returns (PublishResponse) {}
+  rpc Subscribe (SubscribeRequest) returns (SubscribeResponse) {}
+  rpc Consume (ConsumeRequest) returns (stream ConsumeResponse) {}
+  rpc CloseChannel (CloseChannelRequest) returns (CloseChannelResponse) {}
+}
+
+message ConnectRequest {
+  string host = 1;
+  int32 port = 2;
+  string username = 3;
+  string password = 4;
+}
+
+message ConnectResponse {
+  bool success = 1;
+  string error = 2;
+}
+
+message CreateChannelRequest {
+}
+
+message CreateChannelResponse {
+  bool success = 1;
+  string error = 2;
+}
+
+message CreateExchangeRequest {
+  string exchange = 1;
+  string type = 2;
+}
+
+message CreateExchangeResponse {
+  bool success = 1;
+  string error = 2;
+}
+
+message BindQueueRequest {
+  string queue = 1;
+  string exchange = 2;
+  string routingKey = 3;
+}
+
+message BindQueueResponse {
+  bool success = 1;
+  string error = 2;
+}
+
+message PublishRequest {
+  string exchange = 1;
+  string routingKey = 2;
+  string message = 3;
+}
+
+message PublishResponse {
+  bool success = 1;
+  string error = 2;
+}
+
+message SubscribeRequest {
+  string queue = 1;
+}
+
+message SubscribeResponse {
+  bool success = 1;
+  string error = 2;
+}
+
+message ConsumeRequest {
+  string queue = 1;
+}
+
+message ConsumeResponse {
+  string message = 1;
+}
+
+message CloseChannelRequest {
+}
+
+message CloseChannelResponse {
+  bool success = 1;
+  string error = 2;
+}
+

@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+package population;
+
+message Person {
+  string id = 1;
+  string firstname = 2;
+  string lastname = 3;
+  string email = 4;
+  int32 identitycard = 5;
+  string birthdate = 6;
+  int32 phone = 7;
+  string hometown = 8;
+  string address = 9;
+}
+
+service InformationService {
+  rpc GetPerson(Person) returns (PersonResponse);
+  rpc UpdatePerson(Person) returns (PersonResponse);
+}
+
+
+// message PersonRequest {
+//   string id = 1;
+//   Person updatedPerson = 2;
+// }
+
+message PersonResponse {
+  bool created = 1;
+  string message = 2;
+  Person person = 3;
+}
+
+
+

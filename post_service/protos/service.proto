@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+package post;
+
+service DepartmentService {
+  rpc CrateMyDepaFunction (MyRequest) returns (MyResponse);
+  rpc UpdateMyDepaFunction (MyRequest) returns (MyResponse);
+
+}
+service PostsService {
+  rpc CrateMyFunction (MyRequest) returns (MyResponse);
+  rpc UpdateMyFunction (MyRequest) returns (MyResponse);
+}
+
+service TestService {
+  rpc CrateMyFunction (MyRequest) returns (MyResponse);
+  rpc UpdateMyFunction (MyRequest) returns (MyResponse);
+}
+
+service CurrentService {
+  rpc CrateMyFunction (MyRequest) returns (MyResponse);
+  rpc UpdateMyFunction (MyRequest) returns (MyResponse);
+}
+
+
+
+
+
+message MyRequest {
+  string name = 1;
+}
+
+message MyResponse {
+  string message = 1;
+}

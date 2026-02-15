@@ -1,0 +1,52 @@
+syntax = "proto3";
+
+package population;
+
+message Person {
+  string id = 1;
+  string firstname = 2;
+  string lastname = 3;
+  string email = 4;
+  int32 identitycard = 5;
+  string birthdate = 6;
+  int32 phone = 7;
+  string hometown = 8;
+  string address = 9;
+}
+
+service InformationService {
+  rpc GetPerson(PersonId) returns (Person);
+  rpc GetListPerson(PaginationParams) returns (ListPersonResponse);
+  rpc UpdatePerson(UpdatePersonRequest) returns (UpdatePersonResponse);
+  rpc InsertPerson(InsertPersonRequest) returns (InsertPersonResponse);
+}
+
+message PersonId {
+  int32 id = 1;
+}
+
+message PaginationParams {
+  int32 page = 1;
+  int32 pageSize = 2;
+}
+
+message ListPersonResponse {
+  repeated Person persons = 1;
+}
+
+message UpdatePersonRequest {
+  string id = 1;
+  Person updatedPerson = 2;
+}
+
+message UpdatePersonResponse {
+  string message = 1;
+}
+
+message InsertPersonRequest {
+  Person newPerson = 1;
+}
+
+message InsertPersonResponse {
+  string id = 1;
+}

@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "root",
+    "password": "mypassword",
+    "database": "admin_systems",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": "mypassword",
+    "database": "admin_systems",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": "mypassword",
+    "database": "admin_systems",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}

@@ -1,0 +1,68 @@
+syntax = "proto3";
+
+package search;
+
+service SearchService {
+  rpc IndexDocument (IndexDocumentRequest) returns (IndexDocumentResponse);
+  rpc SearchDocuments (SearchDocumentsRequest) returns (SearchDocumentsResponse);
+}
+
+message IndexDocumentRequest {
+  repeated Document documents = 1;
+}
+
+message IndexDocumentResponse {
+  string status = 1;
+}
+
+
+message Filter {
+  string field = 1;
+  repeated string values = 2;
+}
+
+message SortField {
+  string field = 1;
+  string order = 2; // "asc" or "desc"
+}
+
+message SearchDocumentsRequest {
+  string query = 1;
+  string index = 2;
+  int32 page = 3; // default to 1 if not provided
+  int32 size = 4; // default to 10 if not provided
+  repeated SortField sortFields = 5;
+  repeated Filter filters = 6;
+}
+
+message SearchDocumentsResponse {
+  message Hit {
+    string id = 1;
+    string type = 2;
+    string index = 3;
+    double score = 4;
+    map<string,string> source = 5;
+  }
+  repeated Hit hits = 1;
+  int32 totalPages = 2;
+  int32 page = 3;
+  int32 size = 4;
+  int32 totalItems = 5;
+  int32 itemsFrom = 6;
+  int32 itemsEnd = 7;
+}
+
+
+message Value {
+  oneof kind {
+    string string_value = 1;
+    int32 int_value = 2;
+    float float_value = 3;
+    bool bool_value = 4;
+  }
+}
+
+message Document {
+  string id = 1;
+  string source = 2;
+}

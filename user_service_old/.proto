@@ -1,0 +1,43 @@
+syntax = "proto3";
+
+package auth;
+
+message User {
+  string id = 1;
+  string id_nv = 2;
+  string id_don_vi = 3;
+  string username = 4;
+  string email = 5;
+  string password = 6;
+}
+
+message Role {
+  string id = 1;
+  string name = 2;
+}
+
+message Permission {
+  string id = 1;
+  string name = 2;
+  string description = 3;
+}
+
+service AuthService {
+  rpc CreateUser(User) returns (User);
+  rpc AssignRole(AssignRoleRequest) returns (User);
+  rpc CheckPermission(CheckPermissionRequest) returns (CheckPermissionResponse);
+}
+
+message AssignRoleRequest {
+  string userId = 1;
+  string roleId = 2;
+}
+
+message CheckPermissionRequest {
+  string userId = 1;
+  string permissionName = 2;
+}
+
+message CheckPermissionResponse {
+  bool hasPermission = 1;
+}
